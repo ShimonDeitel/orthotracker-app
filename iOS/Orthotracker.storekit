@@ -1,0 +1,42 @@
+{
+  "identifier" : "Orthotracker",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_locale" : "en_US"
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "ORTHOTRACKERGROUP",
+      "localizations" : [],
+      "name" : "Orthotracker Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "1.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "orthotrackersub001",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Compliance streak tracker and before/after photo log",
+              "displayName" : "Orthotracker Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.shimondeitel.orthotracker.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Orthotracker Pro Monthly",
+          "subscriptionGroupID" : "ORTHOTRACKERGROUP",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 3,
+    "minor" : 0
+  }
+}
